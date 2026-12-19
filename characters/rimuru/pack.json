@@ -48,10 +48,7 @@
         "ja": "腰の太刀",
         "ko": "허리의 태도"
       },
-      "keywords": "katana sword blade cord strap 刀 太刀 剑 武器 绑刀绳 绑带",
-      "linkedParts": [
-        "jacket_torso_katana_strap"
-      ]
+      "keywords": "katana sword blade cord strap 刀 太刀 剑 武器 绑刀绳 绑带"
     }
   ],
   "license": "Fan-Work / Non-Commercial Personal Use Only",

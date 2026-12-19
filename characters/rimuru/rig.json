@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Rimuru Tempest - NB3 Live2D",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "headPivot": [
     540,
     444
@@ -49,27 +49,26 @@
       "opacity": 1
     },
     {
-      "id": "prop_katana",
-      "name": "Katana & Charm",
-      "nameZh": "腰间太刀与挂饰",
-      "group": "accessory",
+      "id": "collar_scarf_tails",
+      "name": "Scarf Tails",
+      "nameZh": "围巾流苏",
+      "group": "body",
       "zIndex": 1,
       "pivot": [
         540,
-        610
+        640
       ],
-      "meshCols": 10,
+      "meshCols": 8,
       "meshRows": 10,
-      "src": "parts/prop_katana.png",
+      "src": "parts/collar_scarf_tails.png",
       "bounds": {
-        "x": 287,
-        "y": 634,
-        "w": 488,
-        "h": 298
+        "x": 434,
+        "y": 579,
+        "w": 204,
+        "h": 127
       },
       "visible": true,
-      "opacity": 1,
-      "attach": "shoulder_L"
+      "opacity": 1
     },
     {
       "id": "arm_R",
@@ -183,11 +182,34 @@
       "clipBy": "body_inner"
     },
     {
+      "id": "prop_katana",
+      "name": "Katana & Charm",
+      "nameZh": "腰间太刀与挂饰",
+      "group": "accessory",
+      "zIndex": 7,
+      "pivot": [
+        540,
+        610
+      ],
+      "meshCols": 10,
+      "meshRows": 10,
+      "src": "parts/prop_katana.png",
+      "bounds": {
+        "x": 287,
+        "y": 593,
+        "w": 488,
+        "h": 339
+      },
+      "visible": true,
+      "opacity": 1,
+      "attach": "shoulder_L"
+    },
+    {
       "id": "jacket_torso",
       "name": "Navy Long Coat",
       "nameZh": "深蓝长风衣",
       "group": "body",
-      "zIndex": 7,
+      "zIndex": 8,
       "pivot": [
         540,
         510
@@ -209,7 +231,7 @@
       "name": "Fur Scarf Collar",
       "nameZh": "毛绒围脖",
       "group": "accessory",
-      "zIndex": 8,
+      "zIndex": 9,
       "pivot": [
         540,
         468
@@ -218,32 +240,10 @@
       "meshRows": 10,
       "src": "parts/collar_scarf.png",
       "bounds": {
-        "x": 429,
+        "x": 434,
         "y": 418,
-        "w": 214,
-        "h": 291
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "jacket_torso_katana_strap",
-      "name": "Katana Strap",
-      "nameZh": "绑刀绳",
-      "group": "body",
-      "zIndex": 9,
-      "pivot": [
-        620,
-        640
-      ],
-      "meshCols": 4,
-      "meshRows": 12,
-      "src": "parts/jacket_torso_katana_strap.png",
-      "bounds": {
-        "x": 604,
-        "y": 593,
-        "w": 39,
-        "h": 108
+        "w": 208,
+        "h": 288
       },
       "visible": true,
       "opacity": 1
