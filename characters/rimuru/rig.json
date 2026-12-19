@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Rimuru Tempest - NB3 Live2D",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "headPivot": [
     540,
     444
@@ -49,34 +49,11 @@
       "opacity": 1
     },
     {
-      "id": "prop_katana",
-      "name": "Katana & Charm",
-      "nameZh": "腰间太刀与挂饰",
-      "group": "accessory",
-      "zIndex": 1,
-      "pivot": [
-        540,
-        610
-      ],
-      "meshCols": 10,
-      "meshRows": 10,
-      "src": "parts/prop_katana.png",
-      "bounds": {
-        "x": 287,
-        "y": 634,
-        "w": 488,
-        "h": 298
-      },
-      "visible": true,
-      "opacity": 1,
-      "attach": "shoulder_L"
-    },
-    {
       "id": "arm_R",
       "name": "Right Arm",
       "nameZh": "右臂",
       "group": "body",
-      "zIndex": 2,
+      "zIndex": 1,
       "pivot": [
         464,
         492
@@ -98,7 +75,7 @@
       "name": "Left Arm",
       "nameZh": "左臂",
       "group": "body",
-      "zIndex": 3,
+      "zIndex": 2,
       "pivot": [
         614,
         492
@@ -120,7 +97,7 @@
       "name": "Body Inner",
       "nameZh": "身体与裤靴",
       "group": "body",
-      "zIndex": 4,
+      "zIndex": 3,
       "pivot": [
         540,
         620
@@ -142,7 +119,7 @@
       "name": "Neck Shadow",
       "nameZh": "颈部阴影",
       "group": "body",
-      "zIndex": 5,
+      "zIndex": 4,
       "pivot": [
         540,
         456
@@ -165,7 +142,7 @@
       "name": "Navy Long Coat",
       "nameZh": "深蓝长风衣",
       "group": "body",
-      "zIndex": 6,
+      "zIndex": 5,
       "pivot": [
         540,
         510
@@ -177,7 +154,7 @@
         "x": 372,
         "y": 431,
         "w": 336,
-        "h": 585
+        "h": 587
       },
       "visible": true,
       "opacity": 1
@@ -187,7 +164,7 @@
       "name": "Fur Scarf Collar",
       "nameZh": "毛绒围脖",
       "group": "accessory",
-      "zIndex": 7,
+      "zIndex": 6,
       "pivot": [
         540,
         468
@@ -205,33 +182,34 @@
       "opacity": 1
     },
     {
-      "id": "jacket_torso_katana_strap",
-      "name": "Katana Strap",
-      "nameZh": "绑刀绳",
-      "group": "body",
-      "zIndex": 8,
+      "id": "prop_katana",
+      "name": "Katana & Cord",
+      "nameZh": "腰间太刀与绑刀绳",
+      "group": "accessory",
+      "zIndex": 7,
       "pivot": [
-        620,
+        560,
         640
       ],
-      "meshCols": 4,
+      "meshCols": 12,
       "meshRows": 12,
-      "src": "parts/jacket_torso_katana_strap.png",
+      "src": "parts/prop_katana.png",
       "bounds": {
-        "x": 604,
+        "x": 287,
         "y": 593,
-        "w": 39,
-        "h": 108
+        "w": 488,
+        "h": 339
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "attach": "shoulder_L"
     },
     {
       "id": "ear_R",
       "name": "Right Ear",
       "nameZh": "右耳",
       "group": "head",
-      "zIndex": 9,
+      "zIndex": 8,
       "pivot": [
         486,
         386
@@ -253,7 +231,7 @@
       "name": "Left Ear",
       "nameZh": "左耳",
       "group": "head",
-      "zIndex": 10,
+      "zIndex": 9,
       "pivot": [
         592,
         388
@@ -275,7 +253,7 @@
       "name": "Face Base",
       "nameZh": "脸部底图",
       "group": "head",
-      "zIndex": 11,
+      "zIndex": 10,
       "pivot": [
         540,
         444
@@ -297,7 +275,7 @@
       "name": "Nose",
       "nameZh": "鼻子",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 11,
       "pivot": [
         539,
         398
@@ -319,7 +297,7 @@
       "name": "Right Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 12,
       "pivot": [
         511,
         376.5
@@ -341,7 +319,7 @@
       "name": "Right Iris",
       "nameZh": "右金色虹膜",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 13,
       "pivot": [
         511,
         376.5
@@ -364,7 +342,7 @@
       "name": "Right Sub Highlight",
       "nameZh": "右眼次高光",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 14,
       "pivot": [
         511,
         376.5
@@ -387,7 +365,7 @@
       "name": "Right Main Highlight",
       "nameZh": "右眼主高光",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 15,
       "pivot": [
         511,
         376.5
@@ -410,7 +388,7 @@
       "name": "Right Lower Lashes",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 16,
       "pivot": [
         511,
         376.5
@@ -432,7 +410,7 @@
       "name": "Right Upper Lashes",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 17,
       "pivot": [
         511,
         376.5
@@ -454,7 +432,7 @@
       "name": "Right Eyelid Crease",
       "nameZh": "右双眼皮",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 18,
       "pivot": [
         511,
         376.5
@@ -476,7 +454,7 @@
       "name": "Right Closed Eye",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 19,
       "pivot": [
         511,
         376.5
@@ -498,7 +476,7 @@
       "name": "Left Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 20,
       "pivot": [
         568.5,
         376.5
@@ -520,7 +498,7 @@
       "name": "Left Iris",
       "nameZh": "左金色虹膜",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 21,
       "pivot": [
         568.5,
         376.5
@@ -543,7 +521,7 @@
       "name": "Left Sub Highlight",
       "nameZh": "左眼次高光",
       "group": "face",
-      "zIndex": 23,
+      "zIndex": 22,
       "pivot": [
         568.5,
         376.5
@@ -566,7 +544,7 @@
       "name": "Left Main Highlight",
       "nameZh": "左眼主高光",
       "group": "face",
-      "zIndex": 24,
+      "zIndex": 23,
       "pivot": [
         568.5,
         376.5
@@ -589,7 +567,7 @@
       "name": "Left Lower Lashes",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 25,
+      "zIndex": 24,
       "pivot": [
         568.5,
         376.5
@@ -611,7 +589,7 @@
       "name": "Left Upper Lashes",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 25,
       "pivot": [
         568.5,
         376.5
@@ -633,7 +611,7 @@
       "name": "Left Eyelid Crease",
       "nameZh": "左双眼皮",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 26,
       "pivot": [
         568.5,
         376.5
@@ -655,7 +633,7 @@
       "name": "Left Closed Eye",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 28,
+      "zIndex": 27,
       "pivot": [
         568.5,
         376.5
@@ -677,7 +655,7 @@
       "name": "Mouth Cavity",
       "nameZh": "口腔",
       "group": "face",
-      "zIndex": 29,
+      "zIndex": 28,
       "pivot": [
         539.7,
         416.8
@@ -699,7 +677,7 @@
       "name": "Tongue",
       "nameZh": "舌头",
       "group": "face",
-      "zIndex": 30,
+      "zIndex": 29,
       "pivot": [
         539.7,
         416.8
@@ -722,7 +700,7 @@
       "name": "Teeth",
       "nameZh": "牙齿",
       "group": "face",
-      "zIndex": 31,
+      "zIndex": 30,
       "pivot": [
         539.7,
         416.8
@@ -745,7 +723,7 @@
       "name": "Open Lips",
       "nameZh": "张嘴唇线",
       "group": "face",
-      "zIndex": 32,
+      "zIndex": 31,
       "pivot": [
         539.7,
         416.8
@@ -767,7 +745,7 @@
       "name": "Pout Mouth",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 33,
+      "zIndex": 32,
       "pivot": [
         539.7,
         416.8
@@ -789,7 +767,7 @@
       "name": "Closed Smile",
       "nameZh": "闭嘴微笑",
       "group": "face",
-      "zIndex": 34,
+      "zIndex": 33,
       "pivot": [
         539.7,
         416.8
@@ -811,7 +789,7 @@
       "name": "Right Brow",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 35,
+      "zIndex": 34,
       "pivot": [
         508,
         346
@@ -833,7 +811,7 @@
       "name": "Left Brow",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 36,
+      "zIndex": 35,
       "pivot": [
         570,
         346
@@ -855,7 +833,7 @@
       "name": "Right Side Hair",
       "nameZh": "右侧鬓发",
       "group": "hair",
-      "zIndex": 37,
+      "zIndex": 36,
       "pivot": [
         495,
         290
@@ -877,7 +855,7 @@
       "name": "Left Side Hair",
       "nameZh": "左侧鬓发",
       "group": "hair",
-      "zIndex": 38,
+      "zIndex": 37,
       "pivot": [
         584,
         290
@@ -899,7 +877,7 @@
       "name": "Front Bangs",
       "nameZh": "前刘海",
       "group": "hair",
-      "zIndex": 39,
+      "zIndex": 38,
       "pivot": [
         540,
         270
