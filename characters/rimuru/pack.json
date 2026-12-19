@@ -48,7 +48,10 @@
         "ja": "腰の太刀",
         "ko": "허리의 태도"
       },
-      "keywords": "katana sword blade cord strap 刀 太刀 剑 武器 绑刀绳 绑带"
+      "keywords": "katana sword blade cord strap 刀 太刀 剑 武器 绑刀绳 绑带",
+      "linkedParts": [
+        "jacket_torso_katana_strap"
+      ]
     }
   ],
   "license": "Fan-Work / Non-Commercial Personal Use Only",
@@ -56,35 +59,35 @@
     "zh-CN": {
       "name": "利姆鲁",
       "studioTitle": "利姆鲁 Studio",
-      "tagline": "天蓝长发金瞳魔王 · 39 层全身精拆模型",
+      "tagline": "天蓝长发金瞳魔王 · 41 层全身精拆模型",
       "featureHint": "水蓝渐变长发、毛绒围脖、可切换太刀与独立口眼嘴型",
       "keywords": "利姆鲁 rimuru 萌王 史莱姆 蓝发 金瞳 太刀 魔王 换角色 switch character"
     },
     "zh-TW": {
       "name": "利姆路",
       "studioTitle": "利姆路 Studio",
-      "tagline": "天藍長髮金瞳魔王 · 39 層全身精拆模型",
+      "tagline": "天藍長髮金瞳魔王 · 41 層全身精拆模型",
       "featureHint": "水藍漸變長髮、毛絨圍脖、可切換太刀與獨立口眼嘴型",
       "keywords": "利姆路 rimuru 萌王 史萊姆 藍髮 金瞳 太刀 魔王 換角色 switch character"
     },
     "en": {
       "name": "Rimuru",
       "studioTitle": "Rimuru Studio",
-      "tagline": "Sky-Blue Hair & Golden Eyes · 39-Part Full-Body Rig",
+      "tagline": "Sky-Blue Hair & Golden Eyes · 41-Part Full-Body Rig",
       "featureHint": "Flowing sky-blue hair, fluffy fur scarf, toggleable katana & 6-layer mouth kit",
       "keywords": "rimuru tempest slime tensura blue hair golden eyes katana switch character"
     },
     "ja": {
       "name": "リムル",
       "studioTitle": "リムル Studio",
-      "tagline": "水色ロングヘアと金瞳 · 39パーツ全身モデル",
+      "tagline": "水色ロングヘアと金瞳 · 41パーツ全身モデル",
       "featureHint": "水色ロングヘア・ファーマフラー・着脱可能な太刀＆6層口パク対応",
       "keywords": "リムル テンペスト 転スラ キャラ切替"
     },
     "ko": {
       "name": "리무루",
       "studioTitle": "리무루 Studio",
-      "tagline": "하늘색 장발과 금안 · 39파츠 전신 모델",
+      "tagline": "하늘색 장발과 금안 · 41파츠 전신 모델",
       "featureHint": "하늘색 장발, 퍼 머플러, 탈착 가능한 태도 & 6레이어 입 모양 지원",
       "keywords": "리무루 템페스트 전생슬 캐릭터 전환"
     }

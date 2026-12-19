@@ -6,7 +6,7 @@
     "en": "Rimuru Live2D Character Pack",
     "ja": "リムル Live2D キャラクターパック"
   },
-  "description": "Rimuru Tempest 40-layer full-body Live2D rig (Nano Banana 3 native RGBA layers + WebGL2 FFD & Physics3), shared via the ?pkg= protocol.",
+  "description": "Rimuru Tempest 41-layer full-body Live2D rig (Nano Banana 3 native RGBA layers + WebGL2 FFD & Physics3), shared via the ?pkg= protocol.",
   "author": "Local NB3 Studio",
   "license": "Fan-Work / Non-Commercial Personal Use Only",
   "characters": [
